@@ -1,9 +1,9 @@
-// Keep identical in both sites. Runs synchronously before the first paint.
+// Shared appearance protocol with MiEnfermero. Runs before the first paint.
 (() => {
   const key = 'healthtek.appearance.v1';
   const valid = value => ['light', 'dark', 'system'].includes(value);
   const media = matchMedia('(prefers-color-scheme: dark)');
-  const read = (fallback = 'system') => { try { const value = localStorage.getItem(key); return valid(value) ? value : 'system'; } catch { return fallback; } };
+  const read = (fallback = 'light') => { try { const value = localStorage.getItem(key); return valid(value) ? value : 'light'; } catch { return fallback; } };
   const save = value => { try { localStorage.setItem(key, value); } catch { /* Session-only when storage is unavailable. */ } };
   let preference = read();
   const incoming = new URL(location.href).searchParams.get('appearance');

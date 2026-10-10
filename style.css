@@ -109,3 +109,5 @@ html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:
 @media(max-width:1100px){.appearance-switch{margin-left:auto}}
 @media(max-width:480px){.appearance-switch{width:228px;flex-basis:228px;margin-left:0}}
 @media(prefers-reduced-motion:reduce){.appearance-thumb,.appearance-switch label>span{transition:none}}
+/* Give the wrapped appearance control breathing room inside the mobile header. */
+@media(max-width:800px){.nav{padding-top:12px;padding-bottom:14px}}
