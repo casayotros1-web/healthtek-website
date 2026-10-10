@@ -3,7 +3,7 @@
   const key = 'healthtek.appearance.v1';
   const valid = value => ['light', 'dark', 'system'].includes(value);
   const media = matchMedia('(prefers-color-scheme: dark)');
-  const read = (fallback = 'light') => { try { const value = localStorage.getItem(key); return valid(value) ? value : 'light'; } catch { return fallback; } };
+  const read = (fallback = 'light') => { try { const value = localStorage.getItem(key); return valid(value) ? value : fallback; } catch { return fallback; } };
   const save = value => { try { localStorage.setItem(key, value); } catch { /* Session-only when storage is unavailable. */ } };
   let preference = read();
   const incoming = new URL(location.href).searchParams.get('appearance');
@@ -16,8 +16,11 @@
   }
   function links() {
     document.querySelectorAll('a[data-appearance-link]').forEach(link => {
-      const url = new URL(link.href, location.href);
-      if (url.protocol === 'http:' || url.protocol === 'https:') {
+      const href = link.getAttribute('href');
+      if (!href) return;
+      let url;
+      try { url = new URL(href, location.href); } catch { return; }
+      if (url.protocol === 'https:' && ['healthtek-website.vercel.app', 'mienfermero-website-gamma.vercel.app'].includes(url.hostname) && !url.username && !url.password) {
         url.searchParams.set('appearance', preference);
         link.href = url.href;
       }
@@ -39,7 +42,7 @@
   apply();
   media.addEventListener('change', () => { if (preference === 'system') apply(); });
   window.addEventListener('storage', event => {
-    if (event.storageArea === localStorage && (event.key === key || event.key === null)) { preference = read(preference); apply(); }
+    if (event.key === key || event.key === null) { preference = read(); apply(); }
   });
   window.addEventListener('pageshow', () => { preference = read(preference); apply(); });
   document.addEventListener('change', event => {
