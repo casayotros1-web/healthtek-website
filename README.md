@@ -22,3 +22,14 @@ Logos copiados desde website/public, sin modificar originales. Paleta verde, tur
 
 ## Comprobación
 Instalación y compilación completadas. Respuesta HTTP 200 en ambos sitios. Revisión visual de escritorio y móvil de 390 px; menú abre/cierra al navegar; copiar correo funciona; logos cargan; no hay desbordamiento horizontal móvil. Enlaces de navegación y correo comprobados. Sin publicación externa.
+
+## Apariencia (sin publicación)
+Selector Claro / Oscuro / Predeterminado (sistema) en la barra superior. `public/appearance.js` se ejecuta antes del contenido: valida `appearance` de la URL, restaura `healthtek.appearance.v1` de localStorage y resuelve prefers-color-scheme. Sistema escucha cambios en tiempo real. Si el almacenamiento está bloqueado, la selección funciona durante la sesión.
+
+Los enlaces marcados `data-appearance-link` transmiten la preferencia, incluyendo `system`, mediante `?appearance=light|dark|system`; el destino la guarda y elimina ese parámetro sin perder otros parámetros ni fragmentos. Solo se modifican los enlaces cruzados existentes, sin inventar direcciones públicas. Verificar las URLs locales antes del despliegue.
+
+Las pestañas del MISMO origen (protocolo, hostname y puerto iguales) se sincronizan con el evento storage. Dominios, puertos diferentes y localhost/127.0.0.1 tienen almacenamiento independiente: las pestañas ya abiertas en el otro origen no se actualizan automáticamente. Al seguir un enlace cruzado reciben la elección actual. No existe servicio compartido fiable configurado; no se añade backend, iframe, cookies de terceros ni postMessage con destinos comodín. Los scripts de ambos sitios deben mantenerse idénticos.
+
+Para revisar y guardar después: `git status`, `git diff`, `npm run build` (y `npm run lint` en MiEnfermero), luego agregar únicamente los archivos de este cambio, crear commit y hacer push a la rama deseada. No se ha realizado commit, push ni despliegue. Si Vercel despliega automáticamente al hacer push, revisar o pausar esa integración antes de subir.
+
+Ajuste visual: fondos azul marino, superficies azul pizarra y verde en detalles. Los archivos *-mark.svg muestran el arte original completo con el lienzo blanco eliminado mediante filtro SVG; *-mark-dark.svg adapta su luminosidad al fondo oscuro. PNG originales intactos. Comprobado visualmente en escritorio claro/oscuro y builds correctos.

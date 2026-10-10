@@ -62,3 +62,50 @@
 }
 @media(prefers-reduced-motion:reduce){.orbit,.satellite,.point{animation:none}}
 
+/* Appearance control: native select supports keyboard and assistive technology. */
+:root{color-scheme:light}
+
+
+
+html[data-theme=dark]{color-scheme:dark;--ink:#e9f1fa;--muted:#b7c8dc;--line:#3c536c;--teal:#70ded0;color:#e9f1fa;background:#0b1728}
+@media(max-width:1100px){.nav{flex-wrap:wrap}}
+@media(max-width:480px){}html[data-theme=dark] header,html[data-theme=dark] footer,html[data-theme=dark] .nav nav,html[data-theme=dark] .skip{background:#0b1728;color:var(--ink)}
+html[data-theme=dark] .hero{background:radial-gradient(ellipse at 80% 30%,#183a50,transparent 50%),#10213a}
+html[data-theme=dark] .ecosystem{background:linear-gradient(140deg,#142b43,#1d3850);border-color:var(--line)}
+html[data-theme=dark] .core,html[data-theme=dark] .satellite,html[data-theme=dark] .app-card{background:#152b42;border-color:var(--line)}
+html[data-theme=dark] .art-label,html[data-theme=dark] .art-foot{color:#c4d5e8}
+html[data-theme=dark] .apps{background:#0b1728}
+html[data-theme=dark] .future-card{background:repeating-linear-gradient(135deg,#14283f,#14283f 12px,#193149 12px,#193149 13px);border-color:var(--line)}
+html[data-theme=dark] .status{background:#16443b;border-color:var(--line)}
+html[data-theme=dark] .contact{background:#122a40}
+html[data-theme=dark] .button{background:#08796e;color:#fff}
+html[data-theme=dark] .button:hover{background:#065e56;color:#fff}
+html[data-theme=dark] .menu{color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] .brand img,html[data-theme=dark] .core img,html[data-theme=dark] .product img,html[data-theme=dark] .app-identity>img{mix-blend-mode:normal;background:#fcfdfb;border-radius:8px}
+@media(max-width:800px){.nav{gap:12px}.nav nav{top:100%}.nav .brand{margin-right:auto}}
+.brand img,.core img,.product img,.app-identity>img{object-fit:contain;mix-blend-mode:normal}
+html[data-theme=dark] .brand img,html[data-theme=dark] .core img,html[data-theme=dark] .product img,html[data-theme=dark] .app-identity>img{background:none;border-radius:0}
+html[data-theme=dark] img[src='/healthtek-mark.svg']{content:url('/healthtek-mark-dark.svg')}
+html[data-theme=dark] img[src='/mienfermero-mark.svg']{content:url('/mienfermero-mark-dark.svg')}
+html[data-theme=dark] .purpose{background:#10243b}
+
+/* Three-position switch, with native radio keyboard navigation. */
+.appearance-switch{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(3,1fr);width:236px;flex:0 0 236px;min-width:0;margin:0;padding:4px;border:1px solid #c9dbd9;border-radius:999px;background:#eaf2f1;box-shadow:inset 0 1px 3px #103e4410;font-size:12px}
+.appearance-switch legend{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.appearance-switch label{position:relative;min-width:0;cursor:pointer;border-radius:999px}
+.appearance-switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
+.appearance-switch label>span{position:relative;display:flex;align-items:center;justify-content:center;gap:5px;min-height:36px;white-space:nowrap;color:#526b6c;font-weight:600;border-radius:999px;transition:color .18s}
+.appearance-switch b{font-size:16px;font-weight:400;line-height:1}
+.appearance-thumb{position:absolute;z-index:-1;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);background:#fff;border-radius:999px;box-shadow:0 2px 6px #153e4420;transition:transform .2s ease}
+html[data-appearance=dark] .appearance-thumb{transform:translateX(100%)}
+html[data-appearance=system] .appearance-thumb{transform:translateX(200%)}
+.appearance-switch input:checked+span{color:#075f57}
+.appearance-switch input:focus-visible+span{outline:3px solid #08796e;outline-offset:2px}
+html[data-theme=dark] .appearance-switch{background:#091323;border-color:#3c536c;box-shadow:inset 0 1px 4px #0004}
+html[data-theme=dark] .appearance-thumb{background:#254257;box-shadow:0 2px 6px #0004}
+html[data-theme=dark] .appearance-switch label>span{color:#b7c8dc}
+html[data-theme=dark] .appearance-switch input:checked+span{color:#a5f0dc}
+html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:#70ded0}
+@media(max-width:1100px){.appearance-switch{margin-left:auto}}
+@media(max-width:480px){.appearance-switch{width:228px;flex-basis:228px;margin-left:0}}
+@media(prefers-reduced-motion:reduce){.appearance-thumb,.appearance-switch label>span{transition:none}}
