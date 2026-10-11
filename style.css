@@ -111,3 +111,9 @@ html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:
 @media(prefers-reduced-motion:reduce){.appearance-thumb,.appearance-switch label>span{transition:none}}
 /* Give the wrapped appearance control breathing room inside the mobile header. */
 @media(max-width:800px){.nav{padding-top:12px;padding-bottom:14px}}
+
+/* Center the decorative cross geometrically, independent of font metrics. */
+.future-symbol{position:relative;font-size:0;line-height:1}
+.future-symbol::before,.future-symbol::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:currentColor}
+.future-symbol::before{width:36px;height:3px}
+.future-symbol::after{width:3px;height:36px}
