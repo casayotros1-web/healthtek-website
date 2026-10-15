@@ -112,6 +112,10 @@ html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:
 /* Give the wrapped appearance control breathing room inside the mobile header. */
 @media(max-width:800px){.nav{padding-top:12px;padding-bottom:14px}}
 
+/* Launch preparation: keyboard, touch and narrow screens. */
+.legal-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:.95rem}.legal-links a{padding:10px 0;text-decoration:underline}.nav nav a{min-height:44px;display:inline-flex;align-items:center}.nav{flex-wrap:wrap}main{overflow-wrap:break-word}@media(max-width:620px){html{scroll-padding-top:190px}header,.header{position:relative}}
+@media(max-width:360px){.hero h1{font-size:42px}.facts{flex-wrap:wrap}}
+
 /* Center the decorative cross geometrically, independent of font metrics. */
 .future-symbol{position:relative;font-size:0;line-height:1}
 .future-symbol::before,.future-symbol::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:currentColor}

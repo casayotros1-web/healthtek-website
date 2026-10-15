@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://healthtek-website.vercel.app/sitemap.xml

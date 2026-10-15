@@ -5,3 +5,14 @@ dist/
 .env.*
 !.env.example
 *.bak
+
+# Material privado y respaldos locales
+*recovery*codes*
+*Backup-codes*
+*Info Account*
+*.pem
+*.key
+*.p12
+*.pfx
+Archives/
+Migration-Reports/
