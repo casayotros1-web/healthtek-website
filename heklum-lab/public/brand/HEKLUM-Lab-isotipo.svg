@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="54 53 200 200" role="img" aria-labelledby="title desc">
+<title id="title">HEKLUM Lab — isotipo H Synapse</title><desc id="desc">Reconstrucción vectorial de la guía HEKLUM Lab Synapse. Fondo transparente. Colores #082B66, #087EBB y #12D5C1. Tipografía Sora convertida a contornos. Sin imágenes raster.</desc>
+<defs>
+ <linearGradient id="azul-izquierdo" x1="76" y1="90" x2="120" y2="201" gradientUnits="userSpaceOnUse"><stop stop-color="#087EBB"/><stop offset=".56" stop-color="#082B66"/><stop offset="1" stop-color="#082B66"/></linearGradient>
+ <linearGradient id="azul-derecho" x1="197" y1="84" x2="217" y2="215" gradientUnits="userSpaceOnUse"><stop stop-color="#087EBB"/><stop offset="1" stop-color="#082B66"/></linearGradient>
+ <linearGradient id="conexion" x1="94" y1="94" x2="215" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#087EBB"/><stop offset=".25" stop-color="#12D5C1"/><stop offset=".56" stop-color="#087EBB"/><stop offset=".78" stop-color="#12D5C1"/><stop offset="1" stop-color="#087EBB"/></linearGradient>
+ <radialGradient id="nodo-superior" cx=".63" cy=".7" r=".76"><stop stop-color="#12D5C1"/><stop offset="1" stop-color="#087EBB"/></radialGradient>
+ <linearGradient id="lab" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#12D5C1"/><stop offset="1" stop-color="#087EBB"/></linearGradient>
+</defs><g id="isotipo-H-synapse"><title>H Synapse · conexión y dos nodos</title>
+ <rect x="75" y="81" width="46" height="137" rx="18" fill="url(#azul-izquierdo)"/>
+ <rect x="191" y="83" width="41" height="135" rx="17" fill="url(#azul-derecho)"/>
+ <path d="M76 104 C75 91 85 80 99 80 C113 80 124 90 124 103 C124 116 114 121 117 135 C119 145 127 147 139 141 C160 126 181 141 199 159 C211 172 215 177 224 183 C233 189 235 200 229 209 C223 219 211 221 201 216 C192 212 189 202 185 191 C177 173 159 163 141 159 C121 155 108 149 98 136 C89 123 77 121 76 104 Z" fill="url(#conexion)"/>
+ <path d="M76 104 C76 91 86 80 99 80 C113 80 124 90 124 103 C124 114 117 121 111 126 C103 130 91 126 84 120 C79 116 76 111 76 104 Z" fill="url(#nodo-superior)"/>
+ <circle cx="99.5" cy="104.5" r="7.3" fill="#FFFFFF"/>
+ <circle cx="209.5" cy="193.8" r="8.1" fill="#FFFFFF"/>
+</g></svg>

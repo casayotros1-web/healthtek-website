@@ -7,6 +7,6 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});
 document.querySelector('#app-link').href=miEnfermeroUrl;
 window.healthtekAppearance.set(window.healthtekAppearance.get());
-if(new URL(miEnfermeroUrl).hostname==='localhost')document.querySelector('#app-note').textContent='Vista local de MiEnfermero · abre otra pestaña';
+document.querySelector('#app-note').textContent='Sección del portal Health-Tek';
 document.querySelector('#year').textContent=new Date().getFullYear();
 document.querySelector('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('healthtek.oficial@gmail.com');document.querySelector('#copy-status').textContent='Correo copiado.';}catch{document.querySelector('#copy-status').textContent='Puedes seleccionar y copiar el correo de arriba.';}});

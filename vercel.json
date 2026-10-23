@@ -1,0 +1,52 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/mienfermero",
+      "destination": "/mienfermero/",
+      "permanent": true
+    },
+    {
+      "source": "/heklum-lab",
+      "destination": "/heklum-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/ayuda",
+      "destination": "/mienfermero/ayuda/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/mienfermero/ayuda",
+      "destination": "/mienfermero/ayuda/index.html"
+    },
+    {
+      "source": "/mienfermero/ayuda/",
+      "destination": "/mienfermero/ayuda/index.html"
+    }
+  ]
+}

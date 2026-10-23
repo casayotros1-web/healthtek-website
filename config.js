@@ -1,2 +1,2 @@
-// Sitio oficial de MiEnfermero verificado.
-export const miEnfermeroUrl = 'https://mienfermero-website-gamma.vercel.app/';
+// Product sections share the corporate origin.
+export const miEnfermeroUrl = '/mienfermero/';

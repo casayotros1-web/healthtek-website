@@ -16,3 +16,10 @@ dist/
 *.pfx
 Archives/
 Migration-Reports/
+
+# Rebuilt from heklum-lab/ before the corporate build.
+/public/heklum-lab/
+
+.vercel/
+/mienfermero/dist/
+/mienfermero/node_modules/

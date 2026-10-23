@@ -1,0 +1,5 @@
+node_modules
+.git
+*.bak
+*.respaldo*
+preview-*.mjs

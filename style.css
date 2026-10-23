@@ -121,3 +121,5 @@ html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:
 .future-symbol::before,.future-symbol::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:currentColor}
 .future-symbol::before{width:36px;height:3px}
 .future-symbol::after{width:3px;height:36px}
+
+.heklum-logo{width:min(320px,100%);height:auto;margin:28px 0;background:#fff;padding:12px;border-radius:8px}.heklum-card .button{margin:10px 0}.heklum-card .launch-note{margin-top:22px}

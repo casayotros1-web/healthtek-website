@@ -20,7 +20,7 @@
       if (!href) return;
       let url;
       try { url = new URL(href, location.href); } catch { return; }
-      if (url.protocol === 'https:' && ['healthtek-website.vercel.app', 'mienfermero-website-gamma.vercel.app'].includes(url.hostname) && !url.username && !url.password) {
+      if ((url.origin === location.origin || (url.protocol === 'https:' && ['healthtek-website.vercel.app', 'mienfermero-website-gamma.vercel.app'].includes(url.hostname))) && !url.username && !url.password) {
         url.searchParams.set('appearance', preference);
         link.href = url.href;
       }
