@@ -17,7 +17,7 @@ for(const file of await walk(root)){
 }
 for(const route of ['/','/mienfermero/','/mienfermero/ayuda/','/heklum-lab/']){
  const response=await fetch(base+route);const html=await response.text();
- assert.equal(response.status,200,route);assert.match(html,/Secciones de Health-Tek/);
+ assert.equal(response.status,200,route);assert.doesNotMatch(html,/<nav[^>]*class=["']portal-tabs/);
  assert.doesNotMatch(html,/<form\b|<iframe\b|href=["'][^"']*(?:forms\.gle|docs\.google\.com\/forms)/i);
  results.push({route,status:response.status});
 }

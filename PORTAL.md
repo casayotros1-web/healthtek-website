@@ -9,7 +9,7 @@ Un solo repositorio corporativo: `EvanDmbacher/healthtek-website`.
 | Ayuda de MiEnfermero | `/mienfermero/ayuda/` | `mienfermero/src/HelpPage.tsx` |
 | HEKLUM-Lab | `/heklum-lab/` | `heklum-lab/` |
 
-Las pestañas comunes son enlaces de navegación reales y conservan el historial del navegador. Cada producto conserva sus estilos, imágenes y navegación interna. La preferencia Claro/Oscuro/Sistema usa la clave común `healthtek.appearance.v1`.
+La cabecera muestra solo Health-Tek en Inicio, Health-Tek y MiEnfermero en MiEnfermero/Ayuda, y Health-Tek y HEKLUM-Lab en Laboratorio. Los logos son enlaces reales y conservan el historial del navegador; se elimina la barra de pestañas superior. Cada producto conserva sus estilos, imágenes y navegación interna. La preferencia Claro/Oscuro/Sistema usa la clave común `healthtek.appearance.v1`.
 
 ## Compilación y pruebas
 
