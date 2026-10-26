@@ -129,3 +129,14 @@ html[data-theme=dark] .appearance-switch input:focus-visible+span{outline-color:
 .satellite.future>i{background:#087ebb;margin-left:12px;flex-shrink:0}
 .core{padding:10px 10px 22px}
 html[data-theme=dark] .satellite.future>i{background:#46b5f3}
+
+/* Matching product cards and a neutral placeholder for future projects. */
+.satellite.future{background:#ffffffed}
+.satellite.coming-soon{left:-18px;bottom:58px;animation-delay:-1.8s}
+.coming-soon>b{font-size:28px;line-height:1;font-weight:300;color:#789d8b}
+@media(max-width:620px){
+  .ecosystem{height:520px}
+  .satellite.product{bottom:132px}
+  .satellite.coming-soon{left:-12px;bottom:32px;animation:none}
+  .art-foot{bottom:10px}
+}
