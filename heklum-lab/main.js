@@ -5,6 +5,16 @@ function close(){menu.setAttribute('aria-expanded','false');nav.classList.remove
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){close();menu.focus()}});
 
+document.querySelector('#copy-contact-email').addEventListener('click',async()=>{
+ const status=document.querySelector('#contact-copy-status');
+ try{
+  await navigator.clipboard.writeText('healthtek.oficial@gmail.com');
+  status.textContent='Correo copiado.';
+ }catch{
+  status.textContent='Puedes seleccionar y copiar healthtek.oficial@gmail.com.';
+ }
+});
+
 // Add a brief entrance only as sections enter view; content stays available without JS.
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
  const observer = new IntersectionObserver(items => items.forEach(item => {

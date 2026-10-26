@@ -1,17 +1,12 @@
 /* Ajustes locales limitados a las cabeceras, al fondo del logo y a los complementos. */
 .portal-tabs { display:none !important; }
-.logo-navigation { display:flex;align-items:center;gap:14px;flex:0 0 auto; }
-.logo-navigation a { display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:inherit;min-height:44px;white-space:nowrap; }
-.logo-navigation img { display:block;object-fit:contain;width:auto;height:32px;max-width:none; }
-.logo-navigation .logo-company img { width:32px;height:32px; }
-.logo-navigation .logo-nurse img { width:48px;height:28px; }
-.logo-navigation .logo-lab img { width:116px;height:32px; }
-.logo-navigation strong { font-size:14px;font-weight:700;letter-spacing:-.025em; }
-.logo-navigation .logo-company[aria-current="page"] img { width:40px;height:40px; }
-.logo-navigation .logo-company[aria-current="page"] strong { font-size:18px; }
-.logo-navigation .logo-nurse[aria-current="page"] img { width:56px;height:32px; }
-.logo-navigation .logo-nurse[aria-current="page"] strong { font-size:16px; }
-.logo-navigation .logo-lab[aria-current="page"] img { width:220px;height:50px; }
+.logo-navigation { display:flex;align-items:center;gap:18px;flex:0 0 auto; }
+.logo-navigation a { display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:inherit;min-height:44px;white-space:nowrap; }
+.logo-navigation img { display:block;object-fit:contain;width:auto;height:36px;max-width:none; }
+.logo-navigation .logo-company img { width:36px;height:36px; }
+.logo-navigation .logo-nurse img { width:58px;height:32px; }
+.logo-navigation .logo-lab img { width:174px;height:40px; }
+.logo-navigation strong { font-size:16px;font-weight:700;letter-spacing:-.025em; }
 body[data-local-page="heklum-lab"] .brand,
 body[data-local-page="heklum-lab"] .brand img,
 .heklum-logo,
@@ -37,10 +32,11 @@ details.supplemental-information summary { cursor:pointer;font-weight:650;min-he
 details.supplemental-information p { color:var(--muted); }
 .logo-navigation a:focus-visible { outline:3px solid #08796e;outline-offset:4px;border-radius:4px; }
 @media (max-width:1270px) {
-  .logo-navigation { gap:10px; }
-  .logo-navigation strong { font-size:12px; }
-  .logo-navigation .logo-lab img { width:98px; }
-  .logo-navigation .logo-lab[aria-current="page"] img { width:180px; }
+  .logo-navigation { gap:12px; }
+  .logo-navigation strong { font-size:14px; }
+  .logo-navigation .logo-company img { width:34px;height:34px; }
+  .logo-navigation .logo-nurse img { width:54px;height:30px; }
+  .logo-navigation .logo-lab img { width:156px;height:36px; }
   header .nav #navigation { gap:10px; }
   header .nav #navigation a { font-size:12px; }
   header .nav .appearance-switch { flex-basis:196px;width:196px; }
@@ -59,17 +55,10 @@ details.supplemental-information p { color:var(--muted); }
   .logo-navigation strong { display:none; }
   .logo-navigation .logo-company img { width:30px;height:30px; }
   .logo-navigation .logo-nurse img { width:54px;height:30px; }
-  .logo-navigation .logo-lab img { width:110px;height:30px; }
-  .logo-navigation .logo-lab[aria-current="page"] img { width:110px;height:30px; }
-  .logo-navigation .logo-company[aria-current="page"] img { width:30px;height:30px; }
-  .logo-navigation .logo-nurse[aria-current="page"] img { width:54px;height:30px; }
+  .logo-navigation .logo-lab img { width:130px;height:30px; }
   header .nav .appearance-switch { flex-basis:228px;width:228px;margin-left:0; }
   header .nav #navigation { gap:5px 18px; }
 }
 @media (max-width:360px) {
   .logo-navigation { gap:9px; }
-  .logo-navigation .logo-lab img { width:85px; }
-  .logo-navigation .logo-lab[aria-current="page"] img { width:85px; }
-  .logo-navigation .logo-nurse img { width:44px; }
-  .logo-navigation .logo-nurse[aria-current="page"] img { width:44px; }
 }
