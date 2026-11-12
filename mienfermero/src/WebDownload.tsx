@@ -12,7 +12,7 @@ export function WebDownload() {
       <h3>MiEnfermero Web</h3>
       <p>Accede desde tu teléfono o computadora sin descargar ninguna aplicación. Compatible con Android, iPhone, iPad y Windows.</p>
       <p className="web-access-note" id="web-access-note">
-        Prelanzamiento restringido, reservado a cuentas de Vercel autorizadas por Health-Tek. MiEnfermero Oficial todavía no presta servicios a pacientes.
+        Prelanzamiento público. El registro, las citas, el chat y SOS aún no están habilitados. MiEnfermero todavía no presta servicios a pacientes.
       </p>
       <a className="btn" href={officialAppUrl} aria-describedby="web-access-note">
         Usar MiEnfermero
