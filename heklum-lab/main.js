@@ -134,11 +134,11 @@ function enableAccess(kind, url, message) {
   return link;
 }
 
-const webAccess = enableAccess('web', webPortalUrl, 'Acceso al inicio de sesión oficial de HEKLUM Lab.');
+const webAccess = enableAccess('web', webPortalUrl, 'Acceso oficial para cuentas autorizadas por su laboratorio.');
 enableAccess('windows', windowsDownloadUrl, 'Instalador oficial de HEKLUM Lab para Windows.');
 if (webAccess) {
   const heroAccess = document.querySelector('.hero .text-link');
   heroAccess.href = webAccess.href;
   heroAccess.textContent = 'Acceder a la versión Web ↗';
-  document.querySelector('.launch').textContent = 'Acceso web oficial disponible';
+  document.querySelector('.launch').textContent = 'Acceso web para usuarios autorizados';
 }
