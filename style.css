@@ -140,3 +140,12 @@ html[data-theme=dark] .satellite.future>i{background:#46b5f3}
   .satellite.coming-soon{left:-12px;bottom:32px;animation:none}
   .art-foot{bottom:10px}
 }
+
+/* A50-GIT.14: corporate menu readability */
+@media (min-width: 1200px) {
+  header .nav #navigation > a,
+  header .nav #navigation .apps-section-link {
+    font-size: 15px;
+    font-weight: 500;
+  }
+}

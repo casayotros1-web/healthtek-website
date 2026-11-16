@@ -1,4 +1,4 @@
-export const officialAppUrl = 'https://mienfermero-oficial.vercel.app/'
+export const officialAppUrl = 'https://mienfermero.health-tek.net/'
 
 export function WebDownload() {
   return (

@@ -237,3 +237,111 @@ html[data-theme=dark] .downloads .web-download {
     min-height: 0;
   }
 }
+
+/* A50-GIT.10: aligned desktop navigation */
+/* Conserva la navegacion movil existente. */
+@media (min-width: 1200px) {
+  html:has(.header) {
+    scroll-padding-top: 96px;
+  }
+
+  header.header .container.nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 82px;
+    gap: clamp(10px, 1vw, 20px);
+    padding-block: 0;
+  }
+
+  header.header .nav .logo-navigation {
+    flex: 0 0 auto;
+  }
+
+  header.header .nav #navigation {
+    display: flex;
+    grid-area: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px clamp(8px, .7vw, 12px);
+    white-space: normal;
+  }
+
+  header.header .nav #navigation a {
+    white-space: nowrap;
+    font-size: clamp(11px, .72vw, 13px);
+  }
+
+  header.header .nav .appearance-switch {
+    flex: 0 0 196px;
+    width: 196px;
+    margin: 0;
+  }
+}
+
+/* A50-GIT.12: final header alignment */
+@media (min-width: 1200px) {
+
+  header.header .container.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(12px, 1.3vw, 22px);
+  }
+
+  /* Logos siempre a la izquierda */
+  header.header .nav .logo-navigation {
+    order: 0;
+    flex: 0 0 auto;
+  }
+
+  /* Navegacion centrada y con texto mas grande */
+  header.header .nav #navigation {
+    order: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+    justify-content: center;
+    align-content: center;
+    gap: 8px clamp(10px, 0.85vw, 16px);
+    margin: 0;
+  }
+
+  header.header .nav #navigation a {
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  header.header .nav #navigation .nav-app-button {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  /* Selector de temas al extremo derecho */
+  header.header .nav .appearance-switch {
+    order: 2;
+    flex: 0 0 208px;
+    width: 208px;
+    margin: 0 0 0 auto;
+  }
+}
+
+@media (min-width: 1500px) {
+  header.header .nav #navigation {
+    flex-wrap: nowrap;
+  }
+}
+
+/* A50-GIT.14: menu text readability */
+@media (min-width: 1200px) {
+  header.header .nav #navigation a:not(.nav-app-button) {
+    font-size: 15px;
+    font-weight: 500;
+  }
+}
